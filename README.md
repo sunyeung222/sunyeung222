@@ -1,4 +1,4 @@
-# Yang Sen
+# 3D-Printed Medical Devices — Production & Research
 
 Independent researcher and clear-aligner production technician working on
 **3D-printed medical devices** — from model preparation and printing through
