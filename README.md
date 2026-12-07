@@ -14,7 +14,6 @@ thermoforming, finishing, and quality control.
   layout/nesting, 3D printing, thermoforming, laser marking, cutting,
   polishing, cleaning/disinfection, packaging; ISO 13485 / ISO 14971 / EU MDR
   training certificates
-- 📄 **ORCID:** [0009-0005-8513-7288](https://orcid.org/0009-0005-8513-7288)
 
 Interested in remote collaboration on specimen preparation, thickness/fit
 measurement data, and manufacturing-process research for patient-matched devices.
